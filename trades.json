@@ -838,5 +838,25 @@
         "rsi": 29.452016812989385,
         "rationale": "Sniper setup found! Price > 50-SMA & 15M-RSI = 29.45",
         "currency": "AUD"
+    },
+    {
+        "date": "2026-12-03 13:09:22",
+        "symbol": "TLS",
+        "action": "BUY",
+        "price": 5.14,
+        "sma": 4.9681999999999995,
+        "rsi": 18.188685314035965,
+        "rationale": "Sniper setup found! Price > 50-SMA & 15M-RSI = 18.19",
+        "currency": "AUD"
+    },
+    {
+        "date": "2026-12-03 13:23:44",
+        "symbol": "GPT",
+        "action": "BUY",
+        "price": 4.99,
+        "sma": 4.8162,
+        "rsi": 25.958365986764264,
+        "rationale": "Sniper setup found! Price > 50-SMA & 15M-RSI = 25.96",
+        "currency": "AUD"
     }
 ]

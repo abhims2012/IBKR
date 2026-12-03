@@ -52,6 +52,101 @@
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         
         <!-- PnL Cards -->
+        {% if day1_summary is defined %}
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- Day 1 Total P&L -->
+            <div class="bg-slate-800 rounded-2xl p-5 border border-slate-700 shadow-sm flex flex-col justify-between">
+                <div>
+                    <h2 class="text-xs font-medium text-slate-400 uppercase tracking-wide mb-1">Day 1 Total P&amp;L (All Trades)</h2>
+                    <div class="flex items-baseline gap-2 flex-wrap">
+                        <span class="text-3xl font-bold {{ 'text-green-500' if day1_summary.total_aud_equiv.pnl >= 0 else 'text-red-500' }}">
+                            {{ '+' if day1_summary.total_aud_equiv.pnl > 0 else '' }}${{ "%.2f"|format(day1_summary.total_aud_equiv.pnl) }}
+                        </span>
+                        <span class="text-lg font-semibold {{ 'text-green-400' if day1_summary.total_aud_equiv.pct >= 0 else 'text-red-400' }}">
+                            ({{ "%+.2f"|format(day1_summary.total_aud_equiv.pct) }}%)
+                        </span>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-1">AUD Equiv. &bull; {{ day1_summary.total_aud_equiv.count }} positions since {{ day1_summary.start_date }}</p>
+                </div>
+                <div class="mt-3 pt-3 border-t border-slate-700/60 text-xs text-slate-300 space-y-1">
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">US (USD):</span>
+                        <span class="{{ 'text-green-400' if day1_summary.usd_total.pnl >= 0 else 'text-red-400' }}">{{ "%+.2f"|format(day1_summary.usd_total.pnl) }} ({{ "%+.2f"|format(day1_summary.usd_total.pct) }}%)</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">ASX (AUD):</span>
+                        <span class="{{ 'text-green-400' if day1_summary.aud_total.pnl >= 0 else 'text-red-400' }}">{{ "%+.2f"|format(day1_summary.aud_total.pnl) }} ({{ "%+.2f"|format(day1_summary.aud_total.pct) }}%)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Open Unrealized P&L -->
+            <div class="bg-slate-800 rounded-2xl p-5 border border-slate-700 shadow-sm flex flex-col justify-between">
+                <div>
+                    <h2 class="text-xs font-medium text-slate-400 uppercase tracking-wide mb-1">Open Unrealized P&amp;L</h2>
+                    <div class="flex items-baseline gap-2 flex-wrap">
+                        <span class="text-3xl font-bold {{ 'text-green-500' if day1_summary.open_aud_equiv.pnl >= 0 else 'text-red-500' }}">
+                            {{ '+' if day1_summary.open_aud_equiv.pnl > 0 else '' }}${{ "%.2f"|format(day1_summary.open_aud_equiv.pnl) }}
+                        </span>
+                        <span class="text-lg font-semibold {{ 'text-green-400' if day1_summary.open_aud_equiv.pct >= 0 else 'text-red-400' }}">
+                            ({{ "%+.2f"|format(day1_summary.open_aud_equiv.pct) }}%)
+                        </span>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-1">{{ day1_summary.open_aud_equiv.count }} open positions (AUD Equiv.)</p>
+                </div>
+                <div class="mt-3 pt-3 border-t border-slate-700/60 text-xs text-slate-300 space-y-1">
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">US (USD):</span>
+                        <span class="{{ 'text-green-400' if day1_summary.usd_open.pnl >= 0 else 'text-red-400' }}">{{ "%+.2f"|format(day1_summary.usd_open.pnl) }} ({{ "%+.2f"|format(day1_summary.usd_open.pct) }}%)</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">ASX (AUD):</span>
+                        <span class="{{ 'text-green-400' if day1_summary.aud_open.pnl >= 0 else 'text-red-400' }}">{{ "%+.2f"|format(day1_summary.aud_open.pnl) }} ({{ "%+.2f"|format(day1_summary.aud_open.pct) }}%)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 1 Realized P&L (Closed) -->
+            <div class="bg-slate-800 rounded-2xl p-5 border border-slate-700 shadow-sm flex flex-col justify-between">
+                <div>
+                    <h2 class="text-xs font-medium text-slate-400 uppercase tracking-wide mb-1">Day 1 Realized P&amp;L (Closed)</h2>
+                    <div class="flex items-baseline gap-2 flex-wrap">
+                        <span class="text-3xl font-bold {{ 'text-green-500' if day1_summary.closed_aud_equiv.pnl >= 0 else 'text-red-500' }}">
+                            {{ '+' if day1_summary.closed_aud_equiv.pnl > 0 else '' }}${{ "%.2f"|format(day1_summary.closed_aud_equiv.pnl) }}
+                        </span>
+                        <span class="text-lg font-semibold {{ 'text-green-400' if day1_summary.closed_aud_equiv.pct >= 0 else 'text-red-400' }}">
+                            ({{ "%+.2f"|format(day1_summary.closed_aud_equiv.pct) }}%)
+                        </span>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-1">{{ day1_summary.closed_aud_equiv.count }} closed &bull; Win Rate: {{ day1_summary.win_rate }}% ({{ day1_summary.wins }}W/{{ day1_summary.losses }}L)</p>
+                </div>
+                <div class="mt-3 pt-3 border-t border-slate-700/60 text-xs text-slate-300 space-y-1">
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">US (USD):</span>
+                        <span class="{{ 'text-green-400' if day1_summary.usd_closed.pnl >= 0 else 'text-red-400' }}">{{ "%+.2f"|format(day1_summary.usd_closed.pnl) }} ({{ "%+.2f"|format(day1_summary.usd_closed.pct) }}%)</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">ASX (AUD):</span>
+                        <span class="{{ 'text-green-400' if day1_summary.aud_closed.pnl >= 0 else 'text-red-400' }}">{{ "%+.2f"|format(day1_summary.aud_closed.pnl) }} ({{ "%+.2f"|format(day1_summary.aud_closed.pct) }}%)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Realized P&L (Today) -->
+            <div class="bg-slate-800 rounded-2xl p-5 border border-slate-700 shadow-sm flex flex-col justify-between">
+                <div>
+                    <h2 class="text-xs font-medium text-slate-400 uppercase tracking-wide mb-1">Realized P&amp;L (Today)</h2>
+                    <div class="text-3xl font-bold {{ 'text-green-500' if realized_pnl >= 0 else 'text-red-500' }}">
+                        ${{ "%.2f"|format(realized_pnl) }}
+                    </div>
+                    <p class="text-xs text-slate-400 mt-1">IBKR live session realized</p>
+                </div>
+                <div class="mt-3 pt-3 border-t border-slate-700/60 text-xs text-slate-400">
+                    FX Reference: 1 USD = {{ "%.2f"|format(day1_summary.aud_per_usd) }} AUD
+                </div>
+            </div>
+        </section>
+        {% else %}
         <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700 shadow-sm flex flex-col items-center justify-center">
                 <h2 class="text-sm font-medium text-slate-400 uppercase tracking-wide mb-1">Unrealized P&L</h2>
@@ -66,6 +161,7 @@
                 </div>
             </div>
         </section>
+        {% endif %}
 
         <!-- Current Open Positions -->
         <section>
@@ -77,6 +173,7 @@
             {% if positions %}
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
                 {% for pos in positions %}
+                {% set pos_pct = pos.pnl_pct if pos.pnl_pct is defined else (((pos.market_price - pos.avg_cost) / pos.avg_cost * 100) if (pos.avg_cost > 0 and pos.market_price > 0) else 0.0) %}
                 <div class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 shadow-sm transition hover:border-slate-600">
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-4">
@@ -91,6 +188,7 @@
                             <div class="text-right">
                                 <div class="text-lg font-bold {{ 'text-green-500' if pos.unrealized_pnl >= 0 else 'text-red-500' }}">
                                     {{ '+' if pos.unrealized_pnl > 0 else '' }}${{ "%.2f"|format(pos.unrealized_pnl) }}
+                                    <span class="text-sm font-semibold">({{ "%+.2f"|format(pos_pct) }}%)</span>
                                 </div>
                                 <div class="text-sm text-slate-400">Current: ${{ "%.2f"|format(pos.market_price) }}</div>
                             </div>
@@ -136,9 +234,86 @@
             {% endif %}
         </section>
 
-        <!-- Trade History (Last 30 Days) -->
+        <!-- All Bot Positions Since Day 1 (P&L Ledger) -->
+        {% if ledger is defined and ledger %}
         <section>
-            <h2 class="text-2xl font-semibold text-white mb-4">Trade History (Last 30 Days)</h2>
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+                <div>
+                    <h2 class="text-2xl font-semibold text-white">All Bot Positions Since Day 1 ({{ ledger|length }})</h2>
+                    <p class="text-xs text-slate-400">Open and closed bot positions tracked from {{ day1_summary.start_date }} with absolute ($) and percentage (%) return</p>
+                </div>
+                <div class="inline-flex rounded-lg bg-slate-800 p-1 border border-slate-700 text-xs">
+                    <button onclick="filterLedger('ALL', this)" class="ledger-filter-btn px-3 py-1.5 rounded-md bg-blue-600 text-white font-semibold">All</button>
+                    <button onclick="filterLedger('OPEN', this)" class="ledger-filter-btn px-3 py-1.5 rounded-md text-slate-300 hover:text-white">Open</button>
+                    <button onclick="filterLedger('CLOSED', this)" class="ledger-filter-btn px-3 py-1.5 rounded-md text-slate-300 hover:text-white">Closed</button>
+                </div>
+            </div>
+            <div class="bg-slate-800 rounded-2xl border border-slate-700 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm whitespace-nowrap" id="ledger-table">
+                        <thead class="bg-slate-900/50 text-slate-400 uppercase tracking-wider text-xs">
+                            <tr>
+                                <th class="px-5 py-4 font-medium">Entry Date</th>
+                                <th class="px-5 py-4 font-medium">Symbol</th>
+                                <th class="px-5 py-4 font-medium">Status</th>
+                                <th class="px-5 py-4 font-medium text-right">Qty</th>
+                                <th class="px-5 py-4 font-medium text-right">Entry Price</th>
+                                <th class="px-5 py-4 font-medium text-right">Current / Exit</th>
+                                <th class="px-5 py-4 font-medium text-right">Cost Basis</th>
+                                <th class="px-5 py-4 font-medium text-right">P&amp;L ($)</th>
+                                <th class="px-5 py-4 font-medium text-right">P&amp;L (%)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-700/50">
+                            {% for item in ledger|reverse %}
+                            <tr class="ledger-row hover:bg-slate-700/30 transition" data-status="{{ item.status }}">
+                                <td class="px-5 py-3.5 text-slate-300">
+                                    <div>{{ item.entry_date[:10] }}</div>
+                                    {% if item.exit_date %}
+                                    <div class="text-xs text-slate-500">Exit: {{ item.exit_date[:10] }}</div>
+                                    {% endif %}
+                                </td>
+                                <td class="px-5 py-3.5">
+                                    <div class="flex items-center gap-2">
+                                        <span class="font-bold text-white">{{ item.symbol }}</span>
+                                        <span class="text-[10px] px-1.5 py-0.5 bg-slate-700 text-slate-300 rounded">{{ item.currency }}</span>
+                                    </div>
+                                    <div class="text-xs text-slate-400 truncate w-48">{{ item.name }} &bull; {{ item.sector }}</div>
+                                </td>
+                                <td class="px-5 py-3.5">
+                                    {% if item.status == 'OPEN' %}
+                                    <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded text-xs font-semibold">OPEN</span>
+                                    {% else %}
+                                    <span class="px-2 py-1 bg-slate-600/40 text-slate-300 rounded text-xs font-semibold">CLOSED</span>
+                                    {% if item.exit_source %}
+                                    <div class="text-[11px] text-slate-500 mt-0.5">{{ item.exit_source }}</div>
+                                    {% endif %}
+                                    {% endif %}
+                                </td>
+                                <td class="px-5 py-3.5 text-right text-slate-300">{{ "%.0f"|format(item.quantity) if item.quantity == item.quantity|int else "%.2f"|format(item.quantity) }}</td>
+                                <td class="px-5 py-3.5 text-right text-slate-300">${{ "%.2f"|format(item.avg_cost) }}</td>
+                                <td class="px-5 py-3.5 text-right text-slate-300">
+                                    ${{ "%.2f"|format(item.current_price if item.status == 'OPEN' else item.exit_price) }}
+                                </td>
+                                <td class="px-5 py-3.5 text-right text-slate-300">${{ "%.2f"|format(item.cost_basis) }}</td>
+                                <td class="px-5 py-3.5 text-right font-semibold {{ 'text-green-400' if item.pnl_abs >= 0 else 'text-red-400' }}">
+                                    {{ '+' if item.pnl_abs > 0 else '' }}${{ "%.2f"|format(item.pnl_abs) }}
+                                </td>
+                                <td class="px-5 py-3.5 text-right font-semibold {{ 'text-green-400' if item.pnl_pct >= 0 else 'text-red-400' }}">
+                                    {{ "%+.2f"|format(item.pnl_pct) }}%
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        {% endif %}
+
+        <!-- Trade History -->
+        <section>
+            <h2 class="text-2xl font-semibold text-white mb-4">Buy Signals Log ({{ history|length }})</h2>
             <div class="bg-slate-800 rounded-2xl border border-slate-700 overflow-hidden">
                 <div class="overflow-x-auto">
                     <table class="w-full text-left text-sm whitespace-nowrap">
@@ -203,16 +378,16 @@
                         <h3 class="text-purple-400 font-bold mb-2">3. Capital Limits</h3>
                         <ul class="list-disc list-inside space-y-1">
                             <li><strong>Max ASX Order:</strong> $500 AUD</li>
-                            <li><strong>Max US Order:</strong> $100 USD</li>
-                            <li><strong>Daily ASX Limit:</strong> $1500 AUD</li>
-                            <li><strong>Daily US Limit:</strong> $1500 USD</li>
+                            <li><strong>Max US Order:</strong> $500 USD</li>
+                            <li><strong>Daily ASX Limit:</strong> $5000 AUD</li>
+                            <li><strong>Daily US Limit:</strong> $5000 USD</li>
                         </ul>
                     </div>
                     <div>
                         <h3 class="text-amber-400 font-bold mb-2">4. Watchlist</h3>
                         <ul class="list-disc list-inside space-y-1">
-                            <li>Top 50 US Stocks (S&P 100)</li>
-                            <li>Top 50 ASX Stocks (ASX 50)</li>
+                            <li>200+ Top US &amp; ASX Stocks</li>
+                            <li>US Extended Hours (24/5)</li>
                             <li><em>Editable via watchlist.json</em></li>
                         </ul>
                     </div>
@@ -224,6 +399,23 @@
 
     <!-- PWA Service Worker Registration -->
     <script>
+        function filterLedger(status, btn) {
+            document.querySelectorAll('.ledger-filter-btn').forEach(function(el) {
+                el.classList.remove('bg-blue-600', 'text-white', 'font-semibold');
+                el.classList.add('text-slate-300');
+            });
+            btn.classList.add('bg-blue-600', 'text-white', 'font-semibold');
+            btn.classList.remove('text-slate-300');
+
+            document.querySelectorAll('.ledger-row').forEach(function(row) {
+                if (status === 'ALL' || row.getAttribute('data-status') === status) {
+                    row.style.display = '';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        }
+
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', function() {
                 navigator.serviceWorker.register('sw.js').then(function(registration) {

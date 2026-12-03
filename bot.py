@@ -174,10 +174,7 @@ def log_trade(symbol, action, price, sma, rsi, rationale_msg, currency=''):
     }
     history.append(trade)
     
-    # Keep only last 30 days of trades by date (simple approach: keep last 100 trades)
-    history = history[-100:]
-    
-    with open(trades_path, 'w') as f:
+    with open(trades_path, 'w', encoding='utf-8') as f:
         json.dump(history, f, indent=4)
 
 async def main():
