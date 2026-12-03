@@ -116,10 +116,9 @@ def update_ledger(dir_path, positions, history, now_str, executions_by_sym, posi
         except Exception as e:
             print(f"Error loading bot_ledger.json: {e}")
 
-    # Resolve up to 10 pending_check historical entries per run so we don't block
-    resolved_count = 0
+    # Resolve any pending_check historical entries once via yfinance
     for entry in ledger:
-        if entry.get('status') == 'CLOSED' and entry.get('exit_source') == 'pending_check' and resolved_count < 10:
+        if entry.get('status') == 'CLOSED' and entry.get('exit_source') == 'pending_check':
             fallback = entry.get('exit_price') or entry['avg_cost']
             exit_px, src = resolve_exit_from_yfinance(
                 entry['symbol'], entry['currency'], entry['avg_cost'],
@@ -131,7 +130,6 @@ def update_ledger(dir_path, positions, history, now_str, executions_by_sym, posi
             entry['exit_source'] = src
             entry['pnl_abs'] = round((exit_px - entry['avg_cost']) * entry['quantity'], 2)
             entry['pnl_pct'] = round(((exit_px - entry['avg_cost']) / entry['avg_cost']) * 100.0, 2) if entry['avg_cost'] > 0 else 0.0
-            resolved_count += 1
 
     current_by_sym = {p['symbol']: p for p in positions}
 
@@ -351,13 +349,35 @@ async def generate_and_push_report(ib):
                 print(f"Timeout getting historical data for {symbol} chart")
                 bars = []
             
-            chart_json = "{}"
             if bars:
                 df = util.df(bars)
+                df['date'] = df['date'].astype(str)
+            else:
+                df = pd.DataFrame()
+                try:
+                    import yfinance as yf
+                    yf_sym = to_yf_symbol(symbol, currency)
+                    yf_df = yf.download(yf_sym, period="3mo", progress=False, auto_adjust=False)
+                    if yf_df is not None and not yf_df.empty:
+                        if isinstance(yf_df.columns, pd.MultiIndex):
+                            yf_df.columns = yf_df.columns.get_level_values(0)
+                        yf_df = yf_df.dropna(subset=['Open', 'High', 'Low', 'Close'])
+                        df = pd.DataFrame({
+                            'date': yf_df.index.strftime('%Y-%m-%d'),
+                            'open': yf_df['Open'].astype(float).tolist(),
+                            'high': yf_df['High'].astype(float).tolist(),
+                            'low': yf_df['Low'].astype(float).tolist(),
+                            'close': yf_df['Close'].astype(float).tolist(),
+                        })
+                except Exception as yf_err:
+                    print(f"yfinance chart fallback failed for {symbol}: {yf_err}")
+
+            chart_json = "{}"
+            if not df.empty:
                 df['SMA_50'] = df['close'].rolling(window=50).mean()
 
-                # Fallback to latest daily close if live snapshot failed outside RTH
-                if price <= 0 and len(df) > 0:
+                # Fallback to latest daily close if live snapshot failed outside RTH or timed out
+                if price <= 0:
                     last_bar_close = float(df['close'].iloc[-1])
                     if last_bar_close > 0:
                         price = last_bar_close

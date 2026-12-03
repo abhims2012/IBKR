@@ -180,11 +180,11 @@
         "entry_date": "2026-08-24 19:32:12",
         "last_seen": "2026-09-25 22:44:49",
         "exit_date": "2026-10-10 10:41:35",
-        "exit_price": 404.94,
+        "exit_price": 388.36,
         "current_price": null,
-        "pnl_abs": -212.56,
-        "pnl_pct": -6.16,
-        "exit_source": "pending_check"
+        "pnl_abs": -345.2,
+        "pnl_pct": -10.0,
+        "exit_source": "SL (-10%)"
     },
     {
         "id": "TSCO_2026-08-24_12",
@@ -197,11 +197,11 @@
         "entry_date": "2026-08-24 22:12:08",
         "last_seen": "2026-09-25 22:44:49",
         "exit_date": "2026-10-10 10:41:35",
-        "exit_price": 31.51,
+        "exit_price": 31.28,
         "current_price": null,
-        "pnl_abs": -136.5,
-        "pnl_pct": -9.35,
-        "exit_source": "pending_check"
+        "pnl_abs": -146.16,
+        "pnl_pct": -10.01,
+        "exit_source": "SL (-10%)"
     },
     {
         "id": "ASX_2026-08-24_13",
@@ -214,11 +214,11 @@
         "entry_date": "2026-08-24 13:43:21",
         "last_seen": "2026-09-25 22:44:49",
         "exit_date": "2026-10-10 10:41:35",
-        "exit_price": 57.08,
+        "exit_price": 61.08,
         "current_price": null,
-        "pnl_abs": 8.73,
-        "pnl_pct": 1.73,
-        "exit_source": "pending_check"
+        "pnl_abs": 44.73,
+        "pnl_pct": 8.86,
+        "exit_source": "Market Close"
     },
     {
         "id": "NST_2026-08-19_14",
@@ -231,11 +231,11 @@
         "entry_date": "2026-08-19 10:22:22",
         "last_seen": "2026-09-25 22:44:49",
         "exit_date": "2026-10-10 10:41:35",
-        "exit_price": 22.11,
+        "exit_price": 24.39,
         "current_price": null,
-        "pnl_abs": -1.32,
-        "pnl_pct": -0.27,
-        "exit_source": "pending_check"
+        "pnl_abs": 48.84,
+        "pnl_pct": 10.01,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "CVX_2026-08-25_15",
@@ -248,11 +248,11 @@
         "entry_date": "2026-08-25 20:46:36",
         "last_seen": "2026-10-10 15:05:11",
         "exit_date": "2026-10-18 11:35:12",
-        "exit_price": 212.01,
+        "exit_price": 221.34,
         "current_price": null,
-        "pnl_abs": 21.58,
-        "pnl_pct": 5.36,
-        "exit_source": "pending_check"
+        "pnl_abs": 40.24,
+        "pnl_pct": 10.0,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "XOM_2026-08-25_16",
@@ -265,11 +265,11 @@
         "entry_date": "2026-08-25 20:59:21",
         "last_seen": "2026-10-10 15:05:11",
         "exit_date": "2026-10-18 11:35:12",
-        "exit_price": 168.79,
+        "exit_price": 178.31,
         "current_price": null,
-        "pnl_abs": 40.14,
-        "pnl_pct": 4.13,
-        "exit_source": "pending_check"
+        "pnl_abs": 97.26,
+        "pnl_pct": 10.0,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "HCA_2026-08-25_17",
@@ -282,11 +282,11 @@
         "entry_date": "2026-08-25 21:24:52",
         "last_seen": "2026-10-10 15:05:11",
         "exit_date": "2026-10-18 11:35:12",
-        "exit_price": 445.04,
+        "exit_price": 471.19,
         "current_price": null,
-        "pnl_abs": 16.69,
-        "pnl_pct": 3.9,
-        "exit_source": "pending_check"
+        "pnl_abs": 42.84,
+        "pnl_pct": 10.0,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "COP_2026-08-24_18",
@@ -299,11 +299,11 @@
         "entry_date": "2026-08-24 22:30:29",
         "last_seen": "2026-10-18 11:35:12",
         "exit_date": "2026-10-22 21:54:46",
-        "exit_price": 146.72,
+        "exit_price": 147.52,
         "current_price": null,
-        "pnl_abs": 75.66,
-        "pnl_pct": 9.4,
-        "exit_source": "pending_check"
+        "pnl_abs": 80.46,
+        "pnl_pct": 10.0,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "RMD_2026-08-24_19",
@@ -316,11 +316,11 @@
         "entry_date": "2026-08-24 15:15:57",
         "last_seen": "2026-10-18 11:35:12",
         "exit_date": "2026-10-22 21:54:46",
-        "exit_price": 34.35,
+        "exit_price": 35.33,
         "current_price": null,
-        "pnl_abs": 234.15,
-        "pnl_pct": 6.94,
-        "exit_source": "pending_check"
+        "pnl_abs": 337.05,
+        "pnl_pct": 9.99,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "CSL_2026-09-25_20",
@@ -333,11 +333,11 @@
         "entry_date": "2026-09-25 14:52:23",
         "last_seen": "2026-10-18 11:35:12",
         "exit_date": "2026-10-22 21:54:46",
-        "exit_price": 192.2,
+        "exit_price": 197.0,
         "current_price": null,
-        "pnl_abs": 26.22,
-        "pnl_pct": 7.32,
-        "exit_source": "pending_check"
+        "pnl_abs": 35.82,
+        "pnl_pct": 10.0,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "CPU_2026-08-18_21",
@@ -350,11 +350,11 @@
         "entry_date": "2026-08-18 11:40:17",
         "last_seen": "2026-10-22 21:54:46",
         "exit_date": "2026-11-16 21:54:44",
-        "exit_price": 42.99,
+        "exit_price": 44.01,
         "current_price": null,
-        "pnl_abs": 35.76,
-        "pnl_pct": 7.45,
-        "exit_source": "pending_check"
+        "pnl_abs": 48.0,
+        "pnl_pct": 10.0,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "HMC_2026-08-24_22",
@@ -367,11 +367,11 @@
         "entry_date": "2026-08-24 22:22:40",
         "last_seen": "2026-10-22 21:54:46",
         "exit_date": "2026-11-16 21:54:44",
-        "exit_price": 33.36,
+        "exit_price": 36.34,
         "current_price": null,
-        "pnl_abs": 24.0,
-        "pnl_pct": 0.97,
-        "exit_source": "pending_check"
+        "pnl_abs": 247.5,
+        "pnl_pct": 9.99,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "MDT_2026-08-24_23",
@@ -384,11 +384,11 @@
         "entry_date": "2026-08-24 18:06:18",
         "last_seen": "2026-10-22 21:54:46",
         "exit_date": "2026-11-16 21:54:44",
-        "exit_price": 93.25,
+        "exit_price": 102.76,
         "current_price": null,
-        "pnl_abs": -0.85,
-        "pnl_pct": -0.18,
-        "exit_source": "pending_check"
+        "pnl_abs": 46.7,
+        "pnl_pct": 10.0,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "TM_2026-08-25_24",
@@ -401,11 +401,11 @@
         "entry_date": "2026-08-25 20:52:39",
         "last_seen": "2026-10-22 21:54:46",
         "exit_date": "2026-11-16 21:54:44",
-        "exit_price": 195.6,
+        "exit_price": 214.75,
         "current_price": null,
-        "pnl_abs": 0.74,
-        "pnl_pct": 0.19,
-        "exit_source": "pending_check"
+        "pnl_abs": 39.04,
+        "pnl_pct": 10.0,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "MMM_2026-08-24_25",
@@ -418,11 +418,11 @@
         "entry_date": "2026-08-24 18:27:31",
         "last_seen": "2026-10-22 21:54:46",
         "exit_date": "2026-11-16 21:54:44",
-        "exit_price": 173.2,
+        "exit_price": 194.63,
         "current_price": null,
-        "pnl_abs": -14.96,
-        "pnl_pct": -2.11,
-        "exit_source": "pending_check"
+        "pnl_abs": 70.76,
+        "pnl_pct": 10.0,
+        "exit_source": "TP (+10%)"
     },
     {
         "id": "S32_2026-08-19_26",
@@ -435,11 +435,11 @@
         "entry_date": "2026-08-19 10:28:46",
         "last_seen": "2026-10-22 21:54:46",
         "exit_date": "2026-11-16 21:54:44",
-        "exit_price": 4.36,
+        "exit_price": 4.26,
         "current_price": null,
-        "pnl_abs": -38.85,
-        "pnl_pct": -7.82,
-        "exit_source": "pending_check"
+        "pnl_abs": -49.35,
+        "pnl_pct": -9.94,
+        "exit_source": "SL (-10%)"
     },
     {
         "id": "NAB_2026-08-17_27",
@@ -452,11 +452,11 @@
         "entry_date": "2026-08-17 10:23:37",
         "last_seen": "2026-11-16 21:54:44",
         "exit_date": "2026-11-19 08:11:15",
-        "exit_price": 38.84,
+        "exit_price": 36.24,
         "current_price": null,
-        "pnl_abs": -13.92,
-        "pnl_pct": -2.9,
-        "exit_source": "pending_check"
+        "pnl_abs": -45.12,
+        "pnl_pct": -9.4,
+        "exit_source": "Market Close"
     },
     {
         "id": "TJX_2026-10-22_28",
@@ -469,11 +469,11 @@
         "entry_date": "2026-10-22 21:59:22",
         "last_seen": "2026-11-16 21:54:44",
         "exit_date": "2026-11-19 08:11:15",
-        "exit_price": 134.21,
+        "exit_price": 130.89,
         "current_price": null,
-        "pnl_abs": -33.66,
-        "pnl_pct": -7.72,
-        "exit_source": "pending_check"
+        "pnl_abs": -43.62,
+        "pnl_pct": -10.0,
+        "exit_source": "SL (-10%)"
     },
     {
         "id": "XRO_2026-11-19_29",
@@ -486,11 +486,11 @@
         "entry_date": "2026-11-19 10:30:37",
         "last_seen": "2026-11-19 21:31:48",
         "exit_date": "2026-12-03 13:08:55",
-        "exit_price": 79.35,
+        "exit_price": 71.73,
         "current_price": null,
-        "pnl_abs": -2.1,
-        "pnl_pct": -0.44,
-        "exit_source": "pending_check"
+        "pnl_abs": -47.82,
+        "pnl_pct": -10.0,
+        "exit_source": "SL (-10%)"
     },
     {
         "id": "ALL_2026-08-20_30",
@@ -501,12 +501,12 @@
         "avg_cost": 62.6503,
         "cost_basis": 501.2,
         "entry_date": "2026-08-20 10:55:55",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 62.6503,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 67.205,
+        "pnl_abs": 36.44,
+        "pnl_pct": 7.27,
         "exit_source": null
     },
     {
@@ -518,12 +518,12 @@
         "avg_cost": 268.3485,
         "cost_basis": 1073.39,
         "entry_date": "2026-08-25 21:21:14",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 268.3485,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 267.53,
+        "pnl_abs": -3.27,
+        "pnl_pct": -0.3,
         "exit_source": null
     },
     {
@@ -535,12 +535,12 @@
         "avg_cost": 28.6488,
         "cost_basis": 487.03,
         "entry_date": "2026-10-22 22:03:36",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 28.6488,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 29.27,
+        "pnl_abs": 10.56,
+        "pnl_pct": 2.17,
         "exit_source": null
     },
     {
@@ -552,12 +552,12 @@
         "avg_cost": 183.2634,
         "cost_basis": 366.53,
         "entry_date": "2026-11-16 21:58:36",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 183.2634,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 191.92,
+        "pnl_abs": 17.31,
+        "pnl_pct": 4.72,
         "exit_source": null
     },
     {
@@ -569,12 +569,12 @@
         "avg_cost": 301.4185,
         "cost_basis": 904.26,
         "entry_date": "2026-11-16 22:03:15",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 301.4185,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 303.54,
+        "pnl_abs": 6.36,
+        "pnl_pct": 0.7,
         "exit_source": null
     },
     {
@@ -586,12 +586,12 @@
         "avg_cost": 110.8358,
         "cost_basis": 443.34,
         "entry_date": "2026-11-16 21:58:23",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 110.8358,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 117.76,
+        "pnl_abs": 27.7,
+        "pnl_pct": 6.25,
         "exit_source": null
     },
     {
@@ -603,12 +603,12 @@
         "avg_cost": 227.6633,
         "cost_basis": 1821.31,
         "entry_date": "2026-11-19 08:55:28",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 227.6633,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 235.43,
+        "pnl_abs": 62.13,
+        "pnl_pct": 3.41,
         "exit_source": null
     },
     {
@@ -620,12 +620,12 @@
         "avg_cost": 78.5402,
         "cost_basis": 471.24,
         "entry_date": "2026-11-19 11:16:31",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 78.5402,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 77.14,
+        "pnl_abs": -8.4,
+        "pnl_pct": -1.78,
         "exit_source": null
     },
     {
@@ -637,12 +637,12 @@
         "avg_cost": 4.4284,
         "cost_basis": 504.84,
         "entry_date": "2026-11-19 11:17:11",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 4.4284,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 4.47,
+        "pnl_abs": 4.74,
+        "pnl_pct": 0.94,
         "exit_source": null
     },
     {
@@ -654,12 +654,12 @@
         "avg_cost": 476.3635,
         "cost_basis": 1905.45,
         "entry_date": "2026-11-19 08:58:07",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 476.3635,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 456.92,
+        "pnl_abs": -77.77,
+        "pnl_pct": -4.08,
         "exit_source": null
     },
     {
@@ -671,12 +671,12 @@
         "avg_cost": 421.2992,
         "cost_basis": 421.3,
         "entry_date": "2026-11-19 08:26:31",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 421.2992,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 420.49,
+        "pnl_abs": -0.81,
+        "pnl_pct": -0.19,
         "exit_source": null
     },
     {
@@ -688,12 +688,12 @@
         "avg_cost": 269.3535,
         "cost_basis": 269.35,
         "entry_date": "2026-11-19 08:58:03",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 269.3535,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 269.25,
+        "pnl_abs": -0.1,
+        "pnl_pct": -0.04,
         "exit_source": null
     },
     {
@@ -705,12 +705,12 @@
         "avg_cost": 50.4491,
         "cost_basis": 454.04,
         "entry_date": "2026-11-19 08:29:00",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 50.4491,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 52.58,
+        "pnl_abs": 19.18,
+        "pnl_pct": 4.22,
         "exit_source": null
     },
     {
@@ -722,12 +722,12 @@
         "avg_cost": 5.1969,
         "cost_basis": 504.1,
         "entry_date": "2026-12-03 13:09:22",
-        "last_seen": "2026-12-03 13:34:27",
+        "last_seen": "2026-12-03 13:41:26",
         "exit_date": null,
         "exit_price": null,
-        "current_price": 5.1969,
-        "pnl_abs": 0.0,
-        "pnl_pct": 0.0,
+        "current_price": 5.155,
+        "pnl_abs": -4.07,
+        "pnl_pct": -0.81,
         "exit_source": null
     }
 ]
