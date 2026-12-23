@@ -878,5 +878,15 @@
         "rsi": 28.369837517722303,
         "rationale": "Sniper setup found! Price > 50-SMA & 15M-RSI = 28.37",
         "currency": "AUD"
+    },
+    {
+        "date": "2026-12-03 13:58:32",
+        "symbol": "TCL",
+        "action": "BUY",
+        "price": 14.86,
+        "sma": 14.1328,
+        "rsi": 29.697563689546612,
+        "rationale": "Sniper setup found! Price > 50-SMA & 15M-RSI = 29.70",
+        "currency": "AUD"
     }
 ]
